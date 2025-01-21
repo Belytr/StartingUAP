@@ -26,7 +26,7 @@ function Dni() {
           if (snapshot.exists()) {
             setDocumentos(snapshot.val().documentos);
             if (snapshot.val().documentos.dni.estado !== "Desaprobado") {
-              router.push('/Secundario');
+              router.push('/Home');
             }
           }
         } catch (error) {
@@ -79,7 +79,7 @@ function Dni() {
         await update(child(db, `/Usuario/${user.name}/documentos/dni`), {
           estado: "Pendiente"
         });
-        router.push('/Home');
+        router.push('/Secundario');
       } else {
         console.error('Usuario no válido');
       }
