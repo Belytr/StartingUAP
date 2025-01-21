@@ -25,7 +25,7 @@ function Dni() {
           const snapshot = await get(child(db, `/Usuario/${session.user.name}`));
           if (snapshot.exists()) {
             setDocumentos(snapshot.val().documentos);
-            if (snapshot.val().documentos.dni.estado !== "null") {
+            if (snapshot.val().documentos.dni.estado !== "Desaprobado") {
               router.push('/Secundario');
             }
           }
