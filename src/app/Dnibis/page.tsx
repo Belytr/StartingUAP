@@ -79,7 +79,7 @@ function Dni() {
         await update(child(db, `/Usuario/${user.name}/documentos/dni`), {
           estado: "Pendiente"
         });
-        router.push('/Secundario');
+        router.push('/Home');
       } else {
         console.error('Usuario no válido');
       }
