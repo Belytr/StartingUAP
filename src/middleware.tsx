@@ -1,6 +1,6 @@
 export { default } from "next-auth/middleware"
 
-export const config = { matcher: ["/Home", "/Medico", "/Secundario","/Dnibis", "/Medicobis", "/Secundariobis", "/Estado"] }
+export const config = { matcher: ["/Home", "/Dni", "/Medico", "/Secundario","/Dnibis", "/Medicobis", "/Secundariobis", "/Estado"] }
 // /src/middleware.tsx "/Dni", 
 // import { NextApiRequest, NextApiResponse } from 'next';
 // import { getSession } from 'next-auth/react';
